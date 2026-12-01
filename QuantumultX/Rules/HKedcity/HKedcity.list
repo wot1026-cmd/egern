@@ -1,7 +1,0 @@
-# 规则名称: HKedcity
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,edcity.hk,HKedcity
-HOST-SUFFIX,hkedcity.net,HKedcity
-HOST-SUFFIX,hkreadingcity.net,HKedcity

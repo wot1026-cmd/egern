@@ -1,8 +1,0 @@
-# 规则名称: WeiZhiYunDong
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,dicom365.com,WeiZhiYunDong
-HOST-SUFFIX,dycom365.com,WeiZhiYunDong
-HOST-SUFFIX,wedcm.com,WeiZhiYunDong
-HOST-SUFFIX,weiyunyingxiang.com,WeiZhiYunDong

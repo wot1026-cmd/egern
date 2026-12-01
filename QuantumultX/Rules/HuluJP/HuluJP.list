@@ -1,9 +1,0 @@
-# 规则名称: HuluJP
-# 规则统计: 5
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,happyon.jp,HuluJP
-HOST-SUFFIX,hjholdings.jp,HuluJP
-HOST-SUFFIX,hulu.jp,HuluJP
-HOST-SUFFIX,streaks.jp,HuluJP
-HOST-SUFFIX,yb.uncn.jp,HuluJP

@@ -1,7 +1,0 @@
-# 规则名称: Coolapk
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,coolapk.com,Coolapk
-HOST-SUFFIX,coolapkmarket.com,Coolapk
-HOST-SUFFIX,coolapkmarket.net,Coolapk

@@ -1,7 +1,0 @@
-# 规则名称: PotatoChat_Resolve
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-IP-CIDR,13.251.24.0/24,PotatoChat_Resolve
-IP-CIDR,13.251.41.0/24,PotatoChat_Resolve
-IP-CIDR,17.252.156.0/23,PotatoChat_Resolve

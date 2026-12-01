@@ -1,9 +1,0 @@
-# 规则名称: AMP
-# 规则统计: 5
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN,amp.akamaized.net
-DOMAIN-SUFFIX,amp.dev
-DOMAIN-SUFFIX,ampproject.com
-DOMAIN-SUFFIX,ampproject.net
-DOMAIN-SUFFIX,ampproject.org

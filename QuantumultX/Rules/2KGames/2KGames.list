@@ -1,8 +1,0 @@
-# 规则名称: 2KGames
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,2k.com,2KGames
-HOST-SUFFIX,2kcoretech.online,2KGames
-HOST-SUFFIX,2kgames.com,2KGames
-HOST-SUFFIX,take2games.com,2KGames

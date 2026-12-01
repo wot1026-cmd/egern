@@ -1,8 +1,0 @@
-# 规则名称: MOMOShop
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,momo.dm
-DOMAIN-SUFFIX,momo5188.com
-DOMAIN-SUFFIX,momomall.com.tw
-DOMAIN-SUFFIX,momoshop.com.tw

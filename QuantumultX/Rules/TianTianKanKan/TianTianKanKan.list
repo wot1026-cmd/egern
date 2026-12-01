@@ -1,8 +1,0 @@
-# 规则名称: TianTianKanKan
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,ibangtiao.com,TianTianKanKan
-HOST-SUFFIX,kankanpro.cn,TianTianKanKan
-HOST-SUFFIX,kkstudy.cn,TianTianKanKan
-HOST-SUFFIX,taogepian.com,TianTianKanKan

@@ -1,7 +1,0 @@
-# 规则名称: Aerogard
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,aerogard.com.au,Aerogard
-HOST-SUFFIX,aerogard.com.cn,Aerogard
-HOST-SUFFIX,aerogardcn.com,Aerogard

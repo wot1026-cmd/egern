@@ -1,7 +1,0 @@
-# 规则名称: TestFlight
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN,beta.apple.com
-DOMAIN,testflight.apple.com
-DOMAIN-KEYWORD,testflight

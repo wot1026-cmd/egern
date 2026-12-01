@@ -1,9 +1,0 @@
-# 规则名称: 8btc
-# 规则统计: 5
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,8btc.com,8btc
-HOST-SUFFIX,bystack.com,8btc
-HOST-SUFFIX,chainnode.com,8btc
-HOST-SUFFIX,matpool.com,8btc
-HOST-SUFFIX,matpool.net,8btc

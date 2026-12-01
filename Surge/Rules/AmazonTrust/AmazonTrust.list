@@ -1,7 +1,0 @@
-# 规则名称: AmazonTrust
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,amazontrust.com
-DOMAIN-SUFFIX,awstrust.com
-DOMAIN-SUFFIX,ss2.us

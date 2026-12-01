@@ -1,9 +1,0 @@
-# 规则名称: Jwplayer
-# 规则统计: 5
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,jwpcdn.com,Jwplayer
-HOST-SUFFIX,jwplatform.com,Jwplayer
-HOST-SUFFIX,jwplayer.com,Jwplayer
-HOST-SUFFIX,jwpltx.com,Jwplayer
-HOST-SUFFIX,jwpsrv.com,Jwplayer

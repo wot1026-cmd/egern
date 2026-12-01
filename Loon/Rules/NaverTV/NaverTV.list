@@ -1,7 +1,0 @@
-# 规则名称: NaverTV
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,naver.com
-DOMAIN-SUFFIX,smartmediarep.com
-USER-AGENT,Naver%20TV*

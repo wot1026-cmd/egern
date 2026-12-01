@@ -1,7 +1,0 @@
-# 规则名称: Jfrog
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,bintray.com
-DOMAIN-SUFFIX,jfrog.com
-DOMAIN-SUFFIX,jfrog.org

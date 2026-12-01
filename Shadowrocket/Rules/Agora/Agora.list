@@ -1,7 +1,0 @@
-# 规则名称: Agora
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,agora.io
-DOMAIN-SUFFIX,agoraio.cn
-DOMAIN-SUFFIX,agoralab.co

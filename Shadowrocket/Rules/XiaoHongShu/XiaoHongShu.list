@@ -1,8 +1,0 @@
-# 规则名称: XiaoHongShu
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,fengkongcloud.com
-DOMAIN-SUFFIX,xhscdn.com
-DOMAIN-SUFFIX,xhscdn.net
-DOMAIN-SUFFIX,xiaohongshu.com

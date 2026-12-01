@@ -1,7 +1,0 @@
-# 规则名称: HWTV
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,5itv.tv,HWTV
-HOST-SUFFIX,ocnttv.com,HWTV
-USER-AGENT,HWTVMobile*,HWTV

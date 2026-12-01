@@ -1,8 +1,0 @@
-# 规则名称: HP
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,hp.com,HP
-HOST-SUFFIX,hpstore-china.com,HP
-HOST-SUFFIX,hpstore.com,HP
-HOST-SUFFIX,hpstore.corpmerchandise.com,HP

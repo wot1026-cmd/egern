@@ -1,9 +1,0 @@
-# 规则名称: Acer
-# 规则统计: 5
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,acer-group.com
-DOMAIN-SUFFIX,acer.com
-DOMAIN-SUFFIX,acer.com.cn
-DOMAIN-SUFFIX,founderpc.cn
-DOMAIN-SUFFIX,founderpc.com

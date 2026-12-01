@@ -1,8 +1,0 @@
-# 规则名称: MicrosoftEdge
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN,edge.activity.windows.com
-DOMAIN,edge.microsoft.com
-DOMAIN,iecvlist.microsoft.com
-DOMAIN,msedge.api.cdp.microsoft.com

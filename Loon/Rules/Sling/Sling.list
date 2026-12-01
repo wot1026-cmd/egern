@@ -1,9 +1,0 @@
-# 规则名称: Sling
-# 规则统计: 5
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,dishworld.com
-DOMAIN-SUFFIX,movenetworks.com
-DOMAIN-SUFFIX,movetv.com
-DOMAIN-SUFFIX,sling.com
-DOMAIN-SUFFIX,slinginternational.com

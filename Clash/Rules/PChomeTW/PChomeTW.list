@@ -1,9 +1,0 @@
-# 规则名称: PChomeTW
-# 规则统计: 5
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,ecapi-pchome.cdn.hinet.net
-DOMAIN-SUFFIX,ecimg.tw
-DOMAIN-SUFFIX,pchome.com.tw
-DOMAIN-SUFFIX,pchomepay.com.tw
-DOMAIN-SUFFIX,pcloud.tw

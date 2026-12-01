@@ -1,7 +1,0 @@
-# 规则名称: GitBook
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,gitbook.com
-DOMAIN-SUFFIX,gitbook.io
-DOMAIN-SUFFIX,gitbook.zendesk.com

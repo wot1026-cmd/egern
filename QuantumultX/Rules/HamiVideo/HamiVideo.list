@@ -1,8 +1,0 @@
-# 规则名称: HamiVideo
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-HOST,hls-hichannel.cdn.hinet.net,HamiVideo
-HOST-SUFFIX,hamivideo.hinet.net,HamiVideo
-HOST-SUFFIX,ott.hinet.net,HamiVideo
-HOST-KEYWORD,hamivideo.cdn.hinet.net,HamiVideo

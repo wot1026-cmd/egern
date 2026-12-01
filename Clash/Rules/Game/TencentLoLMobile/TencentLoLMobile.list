@@ -1,7 +1,0 @@
-# 规则名称: TencentLoLMobile
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,riotcdn.net
-DOMAIN-SUFFIX,riotgames.com
-DOMAIN-SUFFIX,wr.pvp.net

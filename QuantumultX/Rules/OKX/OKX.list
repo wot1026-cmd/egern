@@ -1,7 +1,0 @@
-# 规则名称: OKX
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,okex.com,OKX
-HOST-SUFFIX,oklink.com,OKX
-HOST-SUFFIX,okx.com,OKX

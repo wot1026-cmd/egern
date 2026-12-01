@@ -1,8 +1,0 @@
-# 规则名称: Gog
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN,gog.salesmanago.com
-DOMAIN-SUFFIX,gog-statics.com
-DOMAIN-SUFFIX,gog.com
-DOMAIN-SUFFIX,gog.qtlglb.com

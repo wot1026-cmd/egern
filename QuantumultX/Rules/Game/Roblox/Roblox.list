@@ -1,7 +1,0 @@
-# 规则名称: Roblox
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,rbxcdn.com,Roblox
-HOST-KEYWORD,roblox,Roblox
-USER-AGENT,Roblox*,Roblox

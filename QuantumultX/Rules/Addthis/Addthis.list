@@ -1,7 +1,0 @@
-# 规则名称: Addthis
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,addthis.com,Addthis
-HOST-SUFFIX,addthiscdn.com,Addthis
-HOST-SUFFIX,addthisedge.com,Addthis

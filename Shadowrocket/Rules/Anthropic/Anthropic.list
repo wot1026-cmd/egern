@@ -1,7 +1,0 @@
-# 规则名称: Anthropic
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN,servd-anthropic-website.b-cdn.net
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,claude.ai

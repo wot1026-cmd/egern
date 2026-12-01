@@ -1,8 +1,0 @@
-# 规则名称: DigitalOcean
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,digitalocean.com
-DOMAIN-SUFFIX,digitaloceanspaces.com
-DOMAIN-SUFFIX,do.co
-DOMAIN-SUFFIX,nginxconfig.io

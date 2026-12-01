@@ -1,7 +1,0 @@
-# 规则名称: 4chan
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,4cdn.org,4chan
-HOST-SUFFIX,4chan.org,4chan
-HOST-SUFFIX,4channel.org,4chan

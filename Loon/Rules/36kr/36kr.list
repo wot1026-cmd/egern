@@ -1,8 +1,0 @@
-# 规则名称: 36kr
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,36dianping.com
-DOMAIN-SUFFIX,36kr.com
-DOMAIN-SUFFIX,36krcdn.com
-DOMAIN-SUFFIX,36krcnd.com

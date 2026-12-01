@@ -1,6 +1,0 @@
-# 规则名称: AppleMail
-# 规则统计: 2
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,mail.icloud.com.cn,AppleMail
-HOST-SUFFIX,mail.me.com,AppleMail

@@ -1,7 +1,0 @@
-# 规则名称: FindMy
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-HOST,fmfmobile.icloud.com,FindMy
-HOST,fmipmobile.icloud.com,FindMy
-HOST,statici.icloud.com,FindMy

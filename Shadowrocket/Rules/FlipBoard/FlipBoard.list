@@ -1,6 +1,0 @@
-# 规则名称: FlipBoard
-# 规则统计: 2
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,flipboard.com
-DOMAIN-SUFFIX,flipchina.cn

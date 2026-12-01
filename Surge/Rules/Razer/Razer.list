@@ -1,6 +1,0 @@
-# 规则名称: Razer
-# 规则统计: 2
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,razer.com
-DOMAIN-SUFFIX,razerzone.com

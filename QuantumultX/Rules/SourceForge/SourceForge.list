@@ -1,8 +1,0 @@
-# 规则名称: SourceForge
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,fsdn.com,SourceForge
-HOST-SUFFIX,sf.net,SourceForge
-HOST-SUFFIX,sourceforge.com,SourceForge
-HOST-SUFFIX,sourceforge.net,SourceForge

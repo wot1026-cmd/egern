@@ -1,7 +1,0 @@
-# 规则名称: TaiWanGood
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-HOST,hamifans.emome.net,TaiWanGood
-HOST-SUFFIX,skyking.com.tw,TaiWanGood
-USER-AGENT,TaiwanGood*,TaiWanGood

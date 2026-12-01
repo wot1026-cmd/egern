@@ -1,7 +1,0 @@
-# 规则名称: WildRift
-# 规则统计: 3
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,pvp.net,WildRift
-HOST-SUFFIX,riotcdn.net,WildRift
-HOST-SUFFIX,riotgames.com,WildRift

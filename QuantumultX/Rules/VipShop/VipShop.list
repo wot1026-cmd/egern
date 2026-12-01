@@ -1,8 +1,0 @@
-# 规则名称: VipShop
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,appsimg.com,VipShop
-HOST-SUFFIX,appvipshop.com,VipShop
-HOST-SUFFIX,vip.com,VipShop
-HOST-SUFFIX,vipstatic.com,VipShop

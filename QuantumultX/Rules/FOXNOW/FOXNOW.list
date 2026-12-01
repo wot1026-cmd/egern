@@ -1,8 +1,0 @@
-# 规则名称: FOXNOW
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-HOST-SUFFIX,fox.com,FOXNOW
-HOST-SUFFIX,foxdcg.com,FOXNOW
-HOST-SUFFIX,uplynk.com,FOXNOW
-USER-AGENT,FOX%20NOW*,FOXNOW

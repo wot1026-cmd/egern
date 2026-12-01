@@ -1,8 +1,0 @@
-# 规则名称: Collabora
-# 规则统计: 4
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,collabora.co.uk
-DOMAIN-SUFFIX,collabora.com
-DOMAIN-SUFFIX,collabora.org
-DOMAIN-SUFFIX,collaboraoffice.com

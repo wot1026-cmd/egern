@@ -1,6 +1,0 @@
-# 规则名称: Haveibeenpwned
-# 规则统计: 2
-# 来源: blackmatrix7/ios_rule_script
-
-DOMAIN-SUFFIX,haveibeenpwned.com
-DOMAIN-SUFFIX,pwnedpasswords.com
