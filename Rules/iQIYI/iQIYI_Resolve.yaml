@@ -1,6 +1,7 @@
 # 规则名称: iQIYI_Resolve
 # 规则统计: 62
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 1
 
 domain_suffix_set:
   - 71.am

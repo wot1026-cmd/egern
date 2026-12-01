@@ -1,6 +1,7 @@
 # 规则名称: AdvertisingLite
 # 规则统计: 374
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): AND 1、URL-REGEX 2
 
 DOMAIN-KEYWORD,112wan
 DOMAIN-KEYWORD,789htbet

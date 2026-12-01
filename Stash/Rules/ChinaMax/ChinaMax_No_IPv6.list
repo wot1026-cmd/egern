@@ -1,6 +1,7 @@
 # 规则名称: ChinaMax_No_IPv6
 # 规则统计: 8321
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): USER-AGENT 65
 
 DOMAIN-SUFFIX,alibaba
 DOMAIN-SUFFIX,alipay

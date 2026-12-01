@@ -1,6 +1,7 @@
 # 规则名称: Emby
 # 规则统计: 51
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 1
 
 domain_set:
   - emby.enjoyit.eu.org

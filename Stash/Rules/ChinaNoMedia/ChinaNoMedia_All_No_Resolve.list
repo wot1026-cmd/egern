@@ -1,6 +1,7 @@
 # 规则名称: ChinaNoMedia_All_No_Resolve
 # 规则统计: 3624
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): USER-AGENT 31
 
 DOMAIN,analytics.strava.com
 DOMAIN,blzddist1-a.akamaihd.net

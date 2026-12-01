@@ -1,6 +1,7 @@
 # 规则名称: ChinaTest_All
 # 规则统计: 110053
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): USER-AGENT 31
 
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net

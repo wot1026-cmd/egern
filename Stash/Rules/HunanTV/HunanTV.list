@@ -1,6 +1,7 @@
 # 规则名称: HunanTV
 # 规则统计: 7
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): USER-AGENT 1
 
 DOMAIN-SUFFIX,hifuntv.com
 DOMAIN-SUFFIX,hitv.com

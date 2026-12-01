@@ -1,6 +1,7 @@
 # 规则名称: PrimeVideo
 # 规则统计: 16
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): USER-AGENT 2
 
 DOMAIN,atv-ps.amazon.com
 DOMAIN,avodmp4s3ww-a.akamaihd.net

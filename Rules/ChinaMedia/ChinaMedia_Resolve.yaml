@@ -1,6 +1,7 @@
 # 规则名称: ChinaMedia_Resolve
 # 规则统计: 440
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 6
 
 domain_set:
   - 00713915daab0be43def5c338c02c80b.dlied1.cdntips.net

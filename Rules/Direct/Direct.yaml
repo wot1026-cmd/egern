@@ -1,6 +1,7 @@
 # 规则名称: Direct
 # 规则统计: 232
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 36
 
 domain_set:
   - ad.10010.com

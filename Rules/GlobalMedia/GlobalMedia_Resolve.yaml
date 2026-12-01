@@ -1,6 +1,7 @@
 # 规则名称: GlobalMedia_Resolve
 # 规则统计: 1021
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 3
 
 domain_suffix_set:
   - youtube

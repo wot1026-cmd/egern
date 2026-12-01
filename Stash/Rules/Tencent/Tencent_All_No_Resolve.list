@@ -1,6 +1,7 @@
 # 规则名称: Tencent_All_No_Resolve
 # 规则统计: 2518
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): USER-AGENT 5
 
 DOMAIN-SUFFIX,001dl.cn
 DOMAIN-SUFFIX,002dl.cn

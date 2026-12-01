@@ -1,6 +1,7 @@
 # 规则名称: ChinaMax_No_IPv6_Resolve
 # 规则统计: 8374
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 12
 
 domain_suffix_set:
   - alibaba

@@ -1,6 +1,7 @@
 # 规则名称: Microsoft
 # 规则统计: 671
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 2
 
 domain_set:
   - vsmarketplacebadge.apphb.com

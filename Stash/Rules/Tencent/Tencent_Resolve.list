@@ -1,6 +1,7 @@
 # 规则名称: Tencent_Resolve
 # 规则统计: 20
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): USER-AGENT 5
 
 IP-CIDR,101.32.104.4/32
 IP-CIDR,101.32.104.41/32

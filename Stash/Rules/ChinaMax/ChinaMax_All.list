@@ -1,6 +1,7 @@
 # 规则名称: ChinaMax_All
 # 规则统计: 123060
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): USER-AGENT 65
 
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,14033.live.streamtheworld.com

@@ -1,6 +1,7 @@
 # 规则名称: Youku_Resolve
 # 规则统计: 35
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): USER-AGENT 2
 
 DOMAIN-SUFFIX,0co3geye.cn
 DOMAIN-SUFFIX,2isbbess.cn

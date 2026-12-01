@@ -1,6 +1,7 @@
 # 规则名称: Telegram_Resolve
 # 规则统计: 45
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): OR 1
 
 DOMAIN,api.imem.app
 DOMAIN,api.swiftgram.app

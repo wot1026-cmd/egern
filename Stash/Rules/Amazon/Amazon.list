@@ -1,6 +1,7 @@
 # 规则名称: Amazon
 # 规则统计: 203
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): URL-REGEX 1、USER-AGENT 2
 
 DOMAIN-SUFFIX,a2z.com
 DOMAIN-SUFFIX,aboutamazon.cn

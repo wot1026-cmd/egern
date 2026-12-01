@@ -1,6 +1,7 @@
 # 规则名称: Xunlei
 # 规则统计: 31
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 1
 
 domain_suffix_set:
   - 00cdn.com

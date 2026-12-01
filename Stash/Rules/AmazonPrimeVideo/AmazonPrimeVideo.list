@@ -1,6 +1,7 @@
 # 规则名称: AmazonPrimeVideo
 # 规则统计: 26
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): USER-AGENT 2
 
 DOMAIN,d1v5ir2lpwr8os.cloudfront.net
 DOMAIN,d22qjgkvxw22r6.cloudfront.net

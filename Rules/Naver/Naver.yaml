@@ -1,6 +1,7 @@
 # 规则名称: Naver
 # 规则统计: 60
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 1
 
 no_resolve: true
 domain_set:

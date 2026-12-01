@@ -1,6 +1,7 @@
 # 规则名称: Download
 # 规则统计: 7
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 13
 
 domain_suffix_set:
   - qbittorrent.org

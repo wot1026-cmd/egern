@@ -1,6 +1,7 @@
 # 规则名称: TIDAL
 # 规则统计: 4
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): USER-AGENT 2
 
 DOMAIN-SUFFIX,tidal-cms.s3.amazonaws.com
 DOMAIN-SUFFIX,tidal.com

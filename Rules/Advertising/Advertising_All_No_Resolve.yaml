@@ -1,6 +1,7 @@
 # 规则名称: Advertising_All_No_Resolve
 # 规则统计: 291173
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): AND 1
 
 no_resolve: true
 domain_set:

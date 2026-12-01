@@ -1,6 +1,7 @@
 # 规则名称: NetEaseMusic_Resolve
 # 规则统计: 28
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): USER-AGENT 2
 
 DOMAIN,netease.ugcvideoss.ourdvs.com
 DOMAIN-SUFFIX,163yun.com

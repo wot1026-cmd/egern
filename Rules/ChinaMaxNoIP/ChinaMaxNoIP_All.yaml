@@ -1,6 +1,7 @@
 # 规则名称: ChinaMaxNoIP_All
 # 规则统计: 110229
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 12
 
 domain_set:
   - 1-fss24-s0.streamhoster.com

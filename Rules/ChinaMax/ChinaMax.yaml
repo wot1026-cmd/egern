@@ -1,6 +1,7 @@
 # 规则名称: ChinaMax
 # 规则统计: 12686
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 12
 
 no_resolve: true
 domain_suffix_set:

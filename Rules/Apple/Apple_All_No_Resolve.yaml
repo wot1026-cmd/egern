@@ -1,6 +1,7 @@
 # 规则名称: Apple_All_No_Resolve
 # 规则统计: 1602
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 13
 
 no_resolve: true
 domain_set:

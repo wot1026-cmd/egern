@@ -1,6 +1,7 @@
 # 规则名称: GlobalMedia_All
 # 规则统计: 2265
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): URL-REGEX 1、USER-AGENT 69
 
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com

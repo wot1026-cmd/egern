@@ -1,6 +1,7 @@
 # 规则名称: iQIYIIntl_Resolve
 # 规则统计: 19
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 2
 
 domain_set:
   - cache.video.iqiyi.com

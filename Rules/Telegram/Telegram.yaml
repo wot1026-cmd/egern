@@ -1,6 +1,7 @@
 # 规则名称: Telegram
 # 规则统计: 40
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): OR 1、PROCESS-NAME 5
 
 no_resolve: true
 domain_set:

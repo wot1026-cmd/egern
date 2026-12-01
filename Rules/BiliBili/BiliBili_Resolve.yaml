@@ -1,6 +1,7 @@
 # 规则名称: BiliBili_Resolve
 # 规则统计: 127
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 6
 
 domain_set:
   - 0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com

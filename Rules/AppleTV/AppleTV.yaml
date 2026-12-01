@@ -1,6 +1,7 @@
 # 规则名称: AppleTV
 # 规则统计: 9
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): PROCESS-NAME 1
 
 domain_set:
   - hls-amt.itunes.apple.com

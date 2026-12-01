@@ -1,6 +1,7 @@
 # 规则名称: ZhihuAds_Resolve
 # 规则统计: 5
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): URL-REGEX 7、USER-AGENT 1
 
 DOMAIN,appcloud2.in.zhihu.com
 DOMAIN,mqtt.zhihu.com

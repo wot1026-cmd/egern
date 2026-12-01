@@ -1,6 +1,7 @@
 # 规则名称: AdvertisingLite_All
 # 规则统计: 38068
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Egern 不支持): AND 1
 
 domain_set:
   - 00-gov.cn

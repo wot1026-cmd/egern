@@ -1,5 +1,6 @@
 # 规则名称: YouTubeMusic
 # 规则统计: 1
 # 来源: blackmatrix7/ios_rule_script
+# 未转换(Stash 不支持): USER-AGENT 4
 
 DOMAIN,music.youtube.com
