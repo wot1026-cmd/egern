@@ -1,8 +1,8 @@
 # =============================================================================
-# Egern / Stash 规则集自动构建工作流
-# 每天 UTC 0:30 自动运行，从 blackmatrix7/ios_rule_script 的 rule/Surge 下载规则，
-# 生成 Egern 和 Stash 格式（上游没有这两种格式）。
-# Surge / Clash / Loon / QuantumultX / Shadowrocket 请直接引用上游原生目录。
+# 规则集自动同步 / 构建工作流
+# 每天 UTC 0:30 自动运行，从 blackmatrix7/ios_rule_script：
+#   - 原样镜像 Surge / Clash / Loon / QuantumultX / Shadowrocket 五个客户端的原生规则
+#   - 由 rule/Surge 转换生成 Egern 和 Stash 格式（上游没有这两种）
 # 转换逻辑见 scripts/build.py
 # =============================================================================
 name: Build
@@ -58,19 +58,36 @@ jobs:
 
           cd BM7_Tmp
           git sparse-checkout init --cone
-          git sparse-checkout set rule/Surge
+          git sparse-checkout set rule/Surge rule/Clash rule/Loon rule/QuantumultX rule/Shadowrocket
           git checkout master
           cd ..
+
+          # Egern / Stash 的转换源：Surge 规则
           cp -r BM7_Tmp/rule/Surge/* Rules_Raw/
+
+          # 其余客户端：原样镜像上游原生目录到 <客户端>/Rules/
+          # 先检查上游目录是否完整，避免异常时把现有产物清空
+          for c in Clash Loon QuantumultX Shadowrocket Surge; do
+            n=$(find "BM7_Tmp/rule/$c" -type f 2>/dev/null | wc -l)
+            if [ "$n" -lt 100 ]; then
+              echo "❌ 上游 rule/$c 只有 $n 个文件，中止"
+              exit 1
+            fi
+            rm -rf "$c/Rules"
+            mkdir -p "$c/Rules"
+            cp -r "BM7_Tmp/rule/$c/." "$c/Rules/"
+            echo "✅ 镜像 $c: $n 个文件"
+          done
           rm -rf BM7_Tmp
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
 
       # =======================================================================
-      # Step 3: 生成规则集
+      # Step 3: 转换生成 Egern / Stash 规则集
       # Rules/          Egern (完整版 + DNS 精简版)
       # Stash/Rules/    Stash (classical)
+      # （其余客户端已在 Step 2 原样镜像，这里不会改动它们）
       # 清理、排序、去重、格式转换全部在 scripts/build.py 里完成；
       # 目标客户端不支持而被跳过的类型会在日志末尾汇总
       # =======================================================================
