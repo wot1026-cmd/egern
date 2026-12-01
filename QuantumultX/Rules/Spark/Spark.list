@@ -1,0 +1,9 @@
+# 规则名称: Spark
+# 规则统计: 5
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,amplitude.com,Spark
+HOST-SUFFIX,firebaseio.com,Spark
+HOST-SUFFIX,hockeyapp.net,Spark
+HOST-SUFFIX,readdle.com,Spark
+HOST-SUFFIX,smartmailcloud.com,Spark

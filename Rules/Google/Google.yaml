@@ -704,6 +704,6 @@ ip_cidr_set:
   - 216.73.80.0/20
   - 74.125.0.0/16
 user_agent_set:
-  - "%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*"
-  - "*com.google.Drive*"
-  - "Google.Drive*"
+  - '%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*'
+  - '*com.google.Drive*'
+  - 'Google.Drive*'

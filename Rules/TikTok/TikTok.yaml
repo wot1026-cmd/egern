@@ -40,4 +40,4 @@ domain_keyword_set:
   - musical.ly
   - tiktok
 user_agent_set:
-  - "TikTok*"
+  - 'TikTok*'

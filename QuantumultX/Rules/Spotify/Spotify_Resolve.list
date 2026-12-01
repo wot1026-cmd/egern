@@ -1,0 +1,34 @@
+# 规则名称: Spotify_Resolve
+# 规则统计: 30
+# 来源: blackmatrix7/ios_rule_script
+
+HOST,audio4-ak-spotify-com.akamaized.net,Spotify_Resolve
+HOST,cdn-spotify-experiments.conductrics.com,Spotify_Resolve
+HOST,heads-ak-spotify-com.akamaized.net,Spotify_Resolve
+HOST,spotify.com.edgesuite.net,Spotify_Resolve
+HOST,spotify.map.fastly.net,Spotify_Resolve
+HOST,spotify.map.fastlylb.net,Spotify_Resolve
+HOST-SUFFIX,audio-ak-spotify-com.akamaized.net,Spotify_Resolve
+HOST-SUFFIX,byspotify.com,Spotify_Resolve
+HOST-SUFFIX,heads4-ak-spotify-com.akamaized.net,Spotify_Resolve
+HOST-SUFFIX,pscdn.co,Spotify_Resolve
+HOST-SUFFIX,scdn.co,Spotify_Resolve
+HOST-SUFFIX,spoti.fi,Spotify_Resolve
+HOST-SUFFIX,spotify-com.akamaized.net,Spotify_Resolve
+HOST-SUFFIX,spotify-everywhere.com,Spotify_Resolve
+HOST-SUFFIX,spotify.app.link,Spotify_Resolve
+HOST-SUFFIX,spotify.com,Spotify_Resolve
+HOST-SUFFIX,spotify.design,Spotify_Resolve
+HOST-SUFFIX,spotifycdn.com,Spotify_Resolve
+HOST-SUFFIX,spotifycdn.net,Spotify_Resolve
+HOST-SUFFIX,spotifycharts.com,Spotify_Resolve
+HOST-SUFFIX,spotifycodes.com,Spotify_Resolve
+HOST-SUFFIX,spotifyforbrands.com,Spotify_Resolve
+HOST-SUFFIX,spotifyjobs.com,Spotify_Resolve
+HOST-SUFFIX,spotifynewsroom.jp,Spotify_Resolve
+HOST-SUFFIX,spotilocal.com,Spotify_Resolve
+HOST-SUFFIX,tospotify.com,Spotify_Resolve
+HOST-KEYWORD,spotify,Spotify_Resolve
+IP-CIDR,104.154.127.126/32,Spotify_Resolve
+IP-CIDR,35.186.224.47/32,Spotify_Resolve
+USER-AGENT,Spotify*,Spotify_Resolve

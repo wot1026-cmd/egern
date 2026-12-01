@@ -11,4 +11,4 @@ domain_keyword_set:
   - xunlei
   - yunpan
 url_regex_set:
-  - "assets\d+\.xboxlive\.(com|cn)"
+  - 'assets\d+\.xboxlive\.(com|cn)'

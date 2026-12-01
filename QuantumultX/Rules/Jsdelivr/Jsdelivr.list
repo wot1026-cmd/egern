@@ -1,0 +1,7 @@
+# 规则名称: Jsdelivr
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,esm.run,Jsdelivr
+HOST-SUFFIX,jsdelivr.com,Jsdelivr
+HOST-SUFFIX,jsdelivr.net,Jsdelivr

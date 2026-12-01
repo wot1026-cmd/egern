@@ -22,5 +22,5 @@ domain_suffix_set:
 domain_keyword_set:
   - avoddashs
 user_agent_set:
-  - "InstantVideo.US*"
-  - "Prime%20Video*"
+  - 'InstantVideo.US*'
+  - 'Prime%20Video*'

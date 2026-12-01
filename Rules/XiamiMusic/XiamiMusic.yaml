@@ -7,5 +7,5 @@ domain_suffix_set:
   - xiami.fm
   - xiami.net
 user_agent_set:
-  - "walkman*"
-  - "xiami*"
+  - 'walkman*'
+  - 'xiami*'

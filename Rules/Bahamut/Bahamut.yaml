@@ -12,4 +12,4 @@ domain_suffix_set:
   - hinet.net
   - viblast.com
 user_agent_set:
-  - "Anime*"
+  - 'Anime*'

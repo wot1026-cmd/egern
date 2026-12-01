@@ -1,0 +1,9 @@
+# 规则名称: AcFun
+# 规则统计: 5
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,acfun.cn
+DOMAIN-SUFFIX,acfun.com
+DOMAIN-SUFFIX,acfun.tv
+DOMAIN-SUFFIX,aixifan.com
+USER-AGENT,AcFun*

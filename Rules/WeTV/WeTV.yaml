@@ -14,4 +14,4 @@ domain_suffix_set:
 ip_cidr_set:
   - 150.109.28.51/32
 user_agent_set:
-  - "WeTV*"
+  - 'WeTV*'

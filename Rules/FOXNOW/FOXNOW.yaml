@@ -7,4 +7,4 @@ domain_suffix_set:
   - foxdcg.com
   - uplynk.com
 user_agent_set:
-  - "FOX%20NOW*"
+  - 'FOX%20NOW*'

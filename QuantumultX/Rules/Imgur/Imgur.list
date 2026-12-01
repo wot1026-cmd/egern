@@ -1,0 +1,6 @@
+# 规则名称: Imgur
+# 规则统计: 2
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,imgur.com,Imgur
+HOST-SUFFIX,imgurinc.com,Imgur

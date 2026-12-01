@@ -1,0 +1,7 @@
+# 规则名称: XueErSi
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,speiyou.com
+DOMAIN-SUFFIX,xesimg.com
+DOMAIN-SUFFIX,xueersi.com

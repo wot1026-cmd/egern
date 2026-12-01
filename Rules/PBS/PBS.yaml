@@ -5,4 +5,4 @@
 domain_suffix_set:
   - pbs.org
 user_agent_set:
-  - "PBS*"
+  - 'PBS*'

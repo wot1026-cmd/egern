@@ -1164,4 +1164,4 @@ ip_cidr_set:
   - 99.80.34.64/26
   - 99.80.88.0/25
 user_agent_set:
-  - "Argo*"
+  - 'Argo*'

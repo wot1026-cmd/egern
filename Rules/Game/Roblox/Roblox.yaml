@@ -7,4 +7,4 @@ domain_suffix_set:
 domain_keyword_set:
   - roblox
 user_agent_set:
-  - "Roblox*"
+  - 'Roblox*'

@@ -1,0 +1,13 @@
+# 规则名称: ZhongYuanYiShang
+# 规则统计: 9
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,bjesound.com
+DOMAIN-SUFFIX,earlymen.com.cn
+DOMAIN-SUFFIX,esound.cn
+DOMAIN-SUFFIX,esound.net.cn
+DOMAIN-SUFFIX,esound.vip
+DOMAIN-SUFFIX,flymodem.cn
+DOMAIN-SUFFIX,flymodem.com.cn
+DOMAIN-SUFFIX,flymodem.net
+DOMAIN-SUFFIX,iotboss.cn

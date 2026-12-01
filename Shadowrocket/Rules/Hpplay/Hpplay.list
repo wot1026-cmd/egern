@@ -1,0 +1,9 @@
+# 规则名称: Hpplay
+# 规则统计: 5
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,hpplay.cn
+DOMAIN-SUFFIX,hpplay.com.cn
+DOMAIN-SUFFIX,mirrorcast.cn
+DOMAIN-SUFFIX,mirrorcast.com.cn
+DOMAIN-SUFFIX,mirrorcast.tv

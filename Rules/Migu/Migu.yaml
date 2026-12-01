@@ -7,5 +7,5 @@ domain_suffix_set:
   - migu.cn
   - miguvideo.com
 user_agent_set:
-  - "%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91"
-  - "MiguVideo*"
+  - '%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91'
+  - 'MiguVideo*'

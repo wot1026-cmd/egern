@@ -1,0 +1,7 @@
+# 规则名称: Agora
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,agora.io,Agora
+HOST-SUFFIX,agoraio.cn,Agora
+HOST-SUFFIX,agoralab.co,Agora

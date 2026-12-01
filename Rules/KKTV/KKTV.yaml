@@ -9,5 +9,5 @@ domain_suffix_set:
   - kktv.com.tw
   - kktv.me
 user_agent_set:
-  - "KKTV*"
-  - "com.kktv.ios.kktv*"
+  - 'KKTV*'
+  - 'com.kktv.ios.kktv*'

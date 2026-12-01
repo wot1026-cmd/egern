@@ -1,0 +1,9 @@
+# 规则名称: YiChe
+# 规则统计: 5
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,bitauto.com,YiChe
+HOST-SUFFIX,bitautoimg.com,YiChe
+HOST-SUFFIX,cheyisou.com,YiChe
+HOST-SUFFIX,yccdn.com,YiChe
+HOST-SUFFIX,yiche.com,YiChe

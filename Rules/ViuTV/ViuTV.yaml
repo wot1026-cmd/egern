@@ -12,4 +12,4 @@ domain_suffix_set:
   - viu.now.com
   - viu.tv
 user_agent_set:
-  - "Viu*"
+  - 'Viu*'

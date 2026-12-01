@@ -1,0 +1,7 @@
+# 规则名称: All4
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,c4assets.com
+DOMAIN-SUFFIX,channel4.com
+USER-AGENT,All4*

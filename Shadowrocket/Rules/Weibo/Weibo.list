@@ -1,0 +1,8 @@
+# 规则名称: Weibo
+# 规则统计: 4
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,weibo.cn
+DOMAIN-SUFFIX,weibo.com
+DOMAIN-SUFFIX,weibocdn.com
+DOMAIN-KEYWORD,weibo

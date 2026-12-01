@@ -797,17 +797,17 @@ ip_cidr_set:
   - 78.140.131.214/32
   - 88.42.84.136/32
 url_regex_set:
-  - "/\d+/resolve"
-  - "/\d+/sign_d"
-  - "^https?:\/\/.+?\.beacon\.qq\.com"
-  - "^https?:\/\/.+?\.l\.qq\.com"
-  - "^https?:\/\/\w+\.gdt\.qq\.com"
-  - "^https?:\/\/ad\d\.sina\.com"
-  - "^https?:\/\/ad\d\.sina\.com.cn"
-  - "^https?:\/\/app\.58\.com\/api\/log\/"
-  - "^https?:\/\/cdn-1rtb\.caiyunapp\.com/creative/.*$"
-  - "^https?:\/\/d\d.sinaimg.cn"
-  - "^https?:\/\/goblin\.hupu\.com/[^/]+/[^/]+\/interfaceAd\/"
-  - "^https?:\/\/sa\d\.tuisong\.baidu\.com"
-  - "^https?:\/\/sax\w?\.sina\.com\.cn"
-  - "^https?:\/\/update\.pan\.baidu\.com\/statistics"
+  - '/\d+/resolve'
+  - '/\d+/sign_d'
+  - '^https?:\/\/.+?\.beacon\.qq\.com'
+  - '^https?:\/\/.+?\.l\.qq\.com'
+  - '^https?:\/\/\w+\.gdt\.qq\.com'
+  - '^https?:\/\/ad\d\.sina\.com'
+  - '^https?:\/\/ad\d\.sina\.com.cn'
+  - '^https?:\/\/app\.58\.com\/api\/log\/'
+  - '^https?:\/\/cdn-1rtb\.caiyunapp\.com/creative/.*$'
+  - '^https?:\/\/d\d.sinaimg.cn'
+  - '^https?:\/\/goblin\.hupu\.com/[^/]+/[^/]+\/interfaceAd\/'
+  - '^https?:\/\/sa\d\.tuisong\.baidu\.com'
+  - '^https?:\/\/sax\w?\.sina\.com\.cn'
+  - '^https?:\/\/update\.pan\.baidu\.com\/statistics'

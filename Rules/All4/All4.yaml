@@ -6,4 +6,4 @@ domain_suffix_set:
   - c4assets.com
   - channel4.com
 user_agent_set:
-  - "All4*"
+  - 'All4*'

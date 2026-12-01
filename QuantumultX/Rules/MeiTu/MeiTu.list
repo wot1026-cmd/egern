@@ -1,0 +1,8 @@
+# 规则名称: MeiTu
+# 规则统计: 4
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,meipai.com,MeiTu
+HOST-SUFFIX,meitu.com,MeiTu
+HOST-SUFFIX,meitudata.com,MeiTu
+HOST-SUFFIX,meitustat.com,MeiTu

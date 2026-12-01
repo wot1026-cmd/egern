@@ -12,5 +12,5 @@ domain_set:
 domain_suffix_set:
   - tv.apple.com
 user_agent_set:
-  - "AppleTV*"
-  - "com.apple.tv*"
+  - 'AppleTV*'
+  - 'com.apple.tv*'

@@ -1,0 +1,9 @@
+# 规则名称: JianShu
+# 规则统计: 5
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,baijii.com,JianShu
+HOST-SUFFIX,jianshu.com,JianShu
+HOST-SUFFIX,jianshu.io,JianShu
+HOST-SUFFIX,jianshuapi.com,JianShu
+HOST-SUFFIX,shengmingfa.com,JianShu

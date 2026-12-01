@@ -1,0 +1,12 @@
+# 规则名称: Pixiv
+# 规则统计: 8
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,booth.pm,Pixiv
+HOST-SUFFIX,fanbox.cc,Pixiv
+HOST-SUFFIX,pixiv.cat,Pixiv
+HOST-SUFFIX,pixiv.co.jp,Pixiv
+HOST-SUFFIX,pixiv.me,Pixiv
+HOST-SUFFIX,pixiv.net,Pixiv
+HOST-SUFFIX,pixiv.org,Pixiv
+HOST-SUFFIX,pximg.net,Pixiv

@@ -10,4 +10,4 @@ domain_suffix_set:
   - tver.co.jp
   - tver.jp
 user_agent_set:
-  - "TVer-Release*"
+  - 'TVer-Release*'

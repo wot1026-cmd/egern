@@ -15,4 +15,4 @@ domain_suffix_set:
   - max.com
   - maxgo.com
 user_agent_set:
-  - "HBOMAX*"
+  - 'HBOMAX*'

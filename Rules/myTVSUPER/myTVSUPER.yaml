@@ -12,4 +12,4 @@ domain_keyword_set:
   - nowtv100
   - rthklive
 user_agent_set:
-  - "mytv*"
+  - 'mytv*'

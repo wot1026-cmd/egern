@@ -6,4 +6,4 @@ domain_suffix_set:
   - 5itv.tv
   - ocnttv.com
 user_agent_set:
-  - "HWTVMobile*"
+  - 'HWTVMobile*'

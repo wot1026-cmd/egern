@@ -1,0 +1,8 @@
+# 规则名称: AMD
+# 规则统计: 4
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,amd.com,AMD
+HOST-SUFFIX,amd.com.cn,AMD
+HOST-SUFFIX,amdfanstore.com,AMD
+HOST-SUFFIX,radeon.com,AMD

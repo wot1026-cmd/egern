@@ -1,0 +1,7 @@
+# 规则名称: Nikkei
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,nikkei.co.jp
+DOMAIN-SUFFIX,nikkei.com
+DOMAIN-SUFFIX,nikkei.jp

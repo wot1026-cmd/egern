@@ -7,4 +7,4 @@ domain_suffix_set:
   - sndcdn.com
   - soundcloud.com
 user_agent_set:
-  - "SoundCloud*"
+  - 'SoundCloud*'

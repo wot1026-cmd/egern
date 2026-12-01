@@ -1,0 +1,8 @@
+# 规则名称: Fiio
+# 规则统计: 4
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,fiio.cn,Fiio
+HOST-SUFFIX,fiio.com,Fiio
+HOST-SUFFIX,fiio.com.cn,Fiio
+HOST-SUFFIX,fiio.net,Fiio

@@ -1,3 +1,7 @@
+# 规则名称: CGB
+# 规则统计: 1
+# 来源: blackmatrix7/ios_rule_script
+
 no_resolve: true
 domain_set:
   - FUCK-CGB

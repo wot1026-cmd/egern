@@ -1,0 +1,7 @@
+# 规则名称: Mailru
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,imgsmail.ru
+DOMAIN-SUFFIX,mail.ru
+DOMAIN-SUFFIX,mycdn.me

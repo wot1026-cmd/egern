@@ -51,5 +51,5 @@ domain_suffix_set:
   - warnermediacdn.com
   - youboranqs01.com
 user_agent_set:
-  - "HBO%20NOW*"
-  - "HBOMAX*"
+  - 'HBO%20NOW*'
+  - 'HBOMAX*'

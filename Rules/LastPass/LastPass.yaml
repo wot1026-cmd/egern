@@ -5,4 +5,4 @@
 domain_suffix_set:
   - lastpass.com
 user_agent_set:
-  - "LastPass*"
+  - 'LastPass*'

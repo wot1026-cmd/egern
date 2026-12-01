@@ -1,0 +1,7 @@
+# 规则名称: KuKeMusic
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,kuke.com
+DOMAIN-SUFFIX,kukey.com.cn
+DOMAIN-SUFFIX,naxos.cn

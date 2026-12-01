@@ -6,4 +6,4 @@ domain_suffix_set:
   - deezer.com
   - dzcdn.net
 user_agent_set:
-  - "Deezer*"
+  - 'Deezer*'

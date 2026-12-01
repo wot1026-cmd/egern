@@ -1,0 +1,25 @@
+# 规则名称: Twitch_Resolve
+# 规则统计: 21
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,ext-twitch.tv,Twitch_Resolve
+HOST-SUFFIX,jtvnw.net,Twitch_Resolve
+HOST-SUFFIX,live-video.net,Twitch_Resolve
+HOST-SUFFIX,ttvnw.net,Twitch_Resolve
+HOST-SUFFIX,twitch-ext.rootonline.de,Twitch_Resolve
+HOST-SUFFIX,twitch.tv,Twitch_Resolve
+HOST-SUFFIX,twitchcdn.net,Twitch_Resolve
+HOST-SUFFIX,twitchsvc.net,Twitch_Resolve
+HOST-KEYWORD,ttvnw,Twitch_Resolve
+IP6-CIDR,2402:2a80::/32,Twitch_Resolve
+IP-CIDR,103.53.48.0/23,Twitch_Resolve
+IP-CIDR,185.42.204.0/22,Twitch_Resolve
+IP-CIDR,192.108.239.0/24,Twitch_Resolve
+IP-CIDR,192.16.64.0/21,Twitch_Resolve
+IP-CIDR,199.9.248.0/21,Twitch_Resolve
+IP-CIDR,23.160.0.0/24,Twitch_Resolve
+IP-CIDR,45.113.128.0/22,Twitch_Resolve
+IP-CIDR,52.223.192.0/20,Twitch_Resolve
+IP-CIDR,52.223.208.0/21,Twitch_Resolve
+IP-CIDR,52.223.224.0/19,Twitch_Resolve
+IP-CIDR,99.181.64.0/18,Twitch_Resolve

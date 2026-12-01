@@ -338,7 +338,7 @@ ip_cidr_set:
   - 112.53.11.0/24
   - 112.53.20.0/24
 asn_set:
-  - "132203"
+  - '132203'
 user_agent_set:
-  - "MicroMessenger*"
-  - "WeChat*"
+  - 'MicroMessenger*'
+  - 'WeChat*'

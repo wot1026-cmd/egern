@@ -1,0 +1,7 @@
+# 规则名称: Vancl
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,vancl.com,Vancl
+HOST-SUFFIX,vanclimg.com,Vancl
+HOST-SUFFIX,vcimg.com,Vancl

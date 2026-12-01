@@ -1,0 +1,39 @@
+# 规则名称: OpenAI_Resolve
+# 规则统计: 35
+# 来源: blackmatrix7/ios_rule_script
+
+HOST,browser-intake-datadoghq.com,OpenAI_Resolve
+HOST,chat.openai.com.cdn.cloudflare.net,OpenAI_Resolve
+HOST,openai-api.arkoselabs.com,OpenAI_Resolve
+HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,OpenAI_Resolve
+HOST,openaicomproductionae4b.blob.core.windows.net,OpenAI_Resolve
+HOST,production-openaicom-storage.azureedge.net,OpenAI_Resolve
+HOST,static.cloudflareinsights.com,OpenAI_Resolve
+HOST-SUFFIX,ai.com,OpenAI_Resolve
+HOST-SUFFIX,algolia.net,OpenAI_Resolve
+HOST-SUFFIX,api.statsig.com,OpenAI_Resolve
+HOST-SUFFIX,auth0.com,OpenAI_Resolve
+HOST-SUFFIX,chatgpt.com,OpenAI_Resolve
+HOST-SUFFIX,chatgpt.livekit.cloud,OpenAI_Resolve
+HOST-SUFFIX,client-api.arkoselabs.com,OpenAI_Resolve
+HOST-SUFFIX,events.statsigapi.net,OpenAI_Resolve
+HOST-SUFFIX,featuregates.org,OpenAI_Resolve
+HOST-SUFFIX,host.livekit.cloud,OpenAI_Resolve
+HOST-SUFFIX,identrust.com,OpenAI_Resolve
+HOST-SUFFIX,intercom.io,OpenAI_Resolve
+HOST-SUFFIX,intercomcdn.com,OpenAI_Resolve
+HOST-SUFFIX,launchdarkly.com,OpenAI_Resolve
+HOST-SUFFIX,oaistatic.com,OpenAI_Resolve
+HOST-SUFFIX,oaiusercontent.com,OpenAI_Resolve
+HOST-SUFFIX,observeit.net,OpenAI_Resolve
+HOST-SUFFIX,openai.com,OpenAI_Resolve
+HOST-SUFFIX,openaiapi-site.azureedge.net,OpenAI_Resolve
+HOST-SUFFIX,openaicom.imgix.net,OpenAI_Resolve
+HOST-SUFFIX,segment.io,OpenAI_Resolve
+HOST-SUFFIX,sentry.io,OpenAI_Resolve
+HOST-SUFFIX,stripe.com,OpenAI_Resolve
+HOST-SUFFIX,turn.livekit.cloud,OpenAI_Resolve
+HOST-KEYWORD,openai,OpenAI_Resolve
+IP-CIDR,24.199.123.28/32,OpenAI_Resolve
+IP-CIDR,64.23.132.171/32,OpenAI_Resolve
+IP-ASN,20473,OpenAI_Resolve

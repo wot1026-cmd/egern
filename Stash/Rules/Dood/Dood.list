@@ -1,0 +1,7 @@
+# 规则名称: Dood
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,dood.so
+DOMAIN-SUFFIX,dood.video
+DOMAIN-SUFFIX,doodcdn.com

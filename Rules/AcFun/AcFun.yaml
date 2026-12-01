@@ -8,4 +8,4 @@ domain_suffix_set:
   - acfun.tv
   - aixifan.com
 user_agent_set:
-  - "AcFun*"
+  - 'AcFun*'

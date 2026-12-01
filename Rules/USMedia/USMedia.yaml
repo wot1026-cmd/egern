@@ -102,4 +102,4 @@ domain_suffix_set:
   - watchespn.com
   - wwwhuluplus.com
 user_agent_set:
-  - "PPlus*"
+  - 'PPlus*'

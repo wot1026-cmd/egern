@@ -1,5 +1,5 @@
 # 规则名称: iQIYI
-# 规则统计: 60
+# 规则统计: 62
 # 来源: blackmatrix7/ios_rule_script
 
 no_resolve: true
@@ -63,7 +63,9 @@ ip_cidr_set:
   - 23.40.242.10/32
   - 23.53.32.88/32
 user_agent_set:
-  - "PPStream*"
-  - "QIYI*"
-  - "QYPlayer*"
-  - "iQIYI*"
+  - 'PPStream*'
+  - 'QIYI*'
+  - 'QYPlayer*'
+  - 'iQIYI*'
+  - 'iQiYi*'
+  - 'iQiyi*'

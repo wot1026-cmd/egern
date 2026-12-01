@@ -1,0 +1,7 @@
+# 规则名称: Tumblr
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,tmblr.co,Tumblr
+HOST-SUFFIX,tumblr.co,Tumblr
+HOST-SUFFIX,tumblr.com,Tumblr

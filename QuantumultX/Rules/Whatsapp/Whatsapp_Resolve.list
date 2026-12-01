@@ -1,0 +1,21 @@
+# 规则名称: Whatsapp_Resolve
+# 规则统计: 17
+# 来源: blackmatrix7/ios_rule_script
+
+HOST,graph.facebook.com,Whatsapp_Resolve
+HOST-SUFFIX,bintray.com,Whatsapp_Resolve
+HOST-SUFFIX,whatsapp.biz,Whatsapp_Resolve
+HOST-SUFFIX,whatsapp.com,Whatsapp_Resolve
+HOST-SUFFIX,whatsapp.net,Whatsapp_Resolve
+HOST-KEYWORD,whatsapp,Whatsapp_Resolve
+IP-CIDR,158.85.224.160/27,Whatsapp_Resolve
+IP-CIDR,158.85.46.128/27,Whatsapp_Resolve
+IP-CIDR,158.85.5.192/27,Whatsapp_Resolve
+IP-CIDR,173.192.222.160/27,Whatsapp_Resolve
+IP-CIDR,173.192.231.32/27,Whatsapp_Resolve
+IP-CIDR,18.194.0.0/15,Whatsapp_Resolve
+IP-CIDR,184.173.128.0/17,Whatsapp_Resolve
+IP-CIDR,208.43.122.128/27,Whatsapp_Resolve
+IP-CIDR,34.224.0.0/12,Whatsapp_Resolve
+IP-CIDR,50.22.198.204/30,Whatsapp_Resolve
+IP-CIDR,54.242.0.0/15,Whatsapp_Resolve

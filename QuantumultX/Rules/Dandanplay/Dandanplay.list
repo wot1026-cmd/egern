@@ -1,0 +1,7 @@
+# 规则名称: Dandanplay
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,acplay.net,Dandanplay
+HOST-SUFFIX,dandanplay.com,Dandanplay
+HOST-SUFFIX,dandanplayer.com,Dandanplay

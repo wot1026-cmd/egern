@@ -25,4 +25,4 @@ domain_suffix_set:
 domain_keyword_set:
   - .hbogoasia.
 user_agent_set:
-  - "HBO%20GO%20PROD*"
+  - 'HBO%20GO%20PROD*'

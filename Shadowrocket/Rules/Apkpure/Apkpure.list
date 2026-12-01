@@ -1,0 +1,8 @@
+# 规则名称: Apkpure
+# 规则统计: 4
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,apkpure.com
+DOMAIN-SUFFIX,cdnpure.com
+DOMAIN-SUFFIX,pureapk.com
+DOMAIN-SUFFIX,winudf.com

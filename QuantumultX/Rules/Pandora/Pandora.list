@@ -1,0 +1,7 @@
+# 规则名称: Pandora
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,p-cdn.us,Pandora
+HOST-SUFFIX,pandora.com,Pandora
+USER-AGENT,Pandora*,Pandora

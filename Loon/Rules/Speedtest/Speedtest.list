@@ -1,0 +1,13 @@
+# 规则名称: Speedtest
+# 规则统计: 9
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,fast.com
+DOMAIN-SUFFIX,ooklaserver.net
+DOMAIN-SUFFIX,speed.cloudflare.com
+DOMAIN-SUFFIX,speed.dler.io
+DOMAIN-SUFFIX,speedtest.co
+DOMAIN-SUFFIX,speedtest.net
+DOMAIN-SUFFIX,speedtestcustom.com
+DOMAIN-KEYWORD,speedtest
+USER-AGENT,SpeedTest*

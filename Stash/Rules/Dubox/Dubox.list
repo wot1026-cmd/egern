@@ -1,0 +1,6 @@
+# 规则名称: Dubox
+# 规则统计: 2
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,dubox.com
+DOMAIN-SUFFIX,duboxcdn.com

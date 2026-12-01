@@ -1,0 +1,7 @@
+# 规则名称: Scaleflex
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,cloudimage.io,Scaleflex
+HOST-SUFFIX,cloudimg.io,Scaleflex
+HOST-SUFFIX,scaleflex.com,Scaleflex

@@ -1,0 +1,11 @@
+# 规则名称: ALJazeera
+# 规则统计: 7
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,ajplus.net,ALJazeera
+HOST-SUFFIX,aljazeera.com,ALJazeera
+HOST-SUFFIX,aljazeera.net,ALJazeera
+HOST-SUFFIX,palestineremix.com,ALJazeera
+HOST-SUFFIX,sarajevopodopsadom.com,ALJazeera
+HOST-SUFFIX,srebrenica360.com,ALJazeera
+HOST-SUFFIX,syhacked.com,ALJazeera

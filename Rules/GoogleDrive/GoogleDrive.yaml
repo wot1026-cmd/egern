@@ -10,6 +10,6 @@ domain_suffix_set:
   - googledrive.com
   - googleusercontent.com
 user_agent_set:
-  - "%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*"
-  - "*com.google.Drive*"
-  - "Google.Drive*"
+  - '%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*'
+  - '*com.google.Drive*'
+  - 'Google.Drive*'

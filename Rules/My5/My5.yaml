@@ -8,4 +8,4 @@ domain_suffix_set:
   - channel5.com
   - my5.tv
 user_agent_set:
-  - "My5*"
+  - 'My5*'

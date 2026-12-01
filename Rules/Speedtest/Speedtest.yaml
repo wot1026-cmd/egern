@@ -13,4 +13,4 @@ domain_suffix_set:
 domain_keyword_set:
   - speedtest
 user_agent_set:
-  - "SpeedTest*"
+  - 'SpeedTest*'

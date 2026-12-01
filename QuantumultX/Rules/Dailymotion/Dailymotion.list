@@ -1,0 +1,9 @@
+# 规则名称: Dailymotion
+# 规则统计: 5
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,dai.ly,Dailymotion
+HOST-SUFFIX,dailymotion.com,Dailymotion
+HOST-SUFFIX,dm-event.net,Dailymotion
+HOST-SUFFIX,dmcdn.net,Dailymotion
+HOST-SUFFIX,dmxleo.com,Dailymotion

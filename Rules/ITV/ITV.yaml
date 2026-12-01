@@ -8,4 +8,4 @@ domain_suffix_set:
   - itv.com
   - itvstatic.com
 user_agent_set:
-  - "ITV_Player*"
+  - 'ITV_Player*'

@@ -1,0 +1,8 @@
+# 规则名称: KingSmith
+# 规则统计: 4
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,kingsmith.cn
+DOMAIN-SUFFIX,kingsmith.com.cn
+DOMAIN-SUFFIX,walkingpad.cn
+DOMAIN-SUFFIX,walkingpad.com

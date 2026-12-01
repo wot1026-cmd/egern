@@ -1,0 +1,9 @@
+# 规则名称: ShangHaiJuXiao
+# 规则统计: 5
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,bubuying.net,ShangHaiJuXiao
+HOST-SUFFIX,kuaishuru.net,ShangHaiJuXiao
+HOST-SUFFIX,mdvdns.com,ShangHaiJuXiao
+HOST-SUFFIX,mediav.com,ShangHaiJuXiao
+HOST-SUFFIX,mvad.com,ShangHaiJuXiao

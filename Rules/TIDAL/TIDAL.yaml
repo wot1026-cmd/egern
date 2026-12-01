@@ -8,5 +8,5 @@ domain_suffix_set:
   - tidalhifi.com
   - wimpmusic.com
 user_agent_set:
-  - "TIDAL*"
-  - "TIDAL*dia"
+  - 'TIDAL*'
+  - 'TIDAL*dia'

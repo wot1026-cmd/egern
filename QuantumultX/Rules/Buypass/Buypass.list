@@ -1,0 +1,9 @@
+# 规则名称: Buypass
+# 规则统计: 5
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,buypass-ssl.com,Buypass
+HOST-SUFFIX,buypass.com,Buypass
+HOST-SUFFIX,buypass.no,Buypass
+HOST-SUFFIX,buypass.se,Buypass
+HOST-SUFFIX,minid.no,Buypass

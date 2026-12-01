@@ -5,4 +5,4 @@
 domain_suffix_set:
   - peacocktv.com
 user_agent_set:
-  - "PeacockMobile*"
+  - 'PeacockMobile*'

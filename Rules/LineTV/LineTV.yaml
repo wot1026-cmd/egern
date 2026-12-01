@@ -13,4 +13,4 @@ domain_suffix_set:
   - line-scdn.net
   - linetv.tw
 user_agent_set:
-  - "LINE%20TV*"
+  - 'LINE%20TV*'

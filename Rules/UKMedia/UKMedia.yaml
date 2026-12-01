@@ -36,6 +36,6 @@ domain_keyword_set:
   - bbcfmt
   - uk-live
 user_agent_set:
-  - "All4*"
-  - "BBCiPlayer*"
-  - "ITV_Player*"
+  - 'All4*'
+  - 'BBCiPlayer*'
+  - 'ITV_Player*'

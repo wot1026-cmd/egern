@@ -1,0 +1,38 @@
+# 规则名称: ChinaUnicom_Resolve
+# 规则统计: 34
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,10010.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,10010.com,ChinaUnicom_Resolve
+HOST-SUFFIX,10010.com.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,10010.net,ChinaUnicom_Resolve
+HOST-SUFFIX,17wo.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,chinaunicom.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,chinaunicom.com,ChinaUnicom_Resolve
+HOST-SUFFIX,chinaunicom.com.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,chinaunicom.com.hk,ChinaUnicom_Resolve
+HOST-SUFFIX,chinaunicombidding.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,chinaunicomglobal.com,ChinaUnicom_Resolve
+HOST-SUFFIX,cu5gaia.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,cu5gaia.com,ChinaUnicom_Resolve
+HOST-SUFFIX,cuecp.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,cupb.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,e-engine.com.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,gd10010.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,gd116114.net.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,gd165.com,ChinaUnicom_Resolve
+HOST-SUFFIX,gnoc.com.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,mucfc.com,ChinaUnicom_Resolve
+HOST-SUFFIX,mychinaunicom.com,ChinaUnicom_Resolve
+HOST-SUFFIX,unicomgd.com,ChinaUnicom_Resolve
+HOST-SUFFIX,unicompayment.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,unicompayment.com,ChinaUnicom_Resolve
+HOST-SUFFIX,unicompayment.net,ChinaUnicom_Resolve
+HOST-SUFFIX,unicompayment.org,ChinaUnicom_Resolve
+HOST-SUFFIX,unimip.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,wo-link.tech,ChinaUnicom_Resolve
+HOST-SUFFIX,wo.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,wo.com.cn,ChinaUnicom_Resolve
+HOST-SUFFIX,wobaif.com,ChinaUnicom_Resolve
+HOST-SUFFIX,wom186.com,ChinaUnicom_Resolve
+IP-CIDR,113.200.56.63/32,ChinaUnicom_Resolve

@@ -1,0 +1,8 @@
+# 规则名称: AOL
+# 规则统计: 4
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,aol.ca
+DOMAIN-SUFFIX,aol.co.uk
+DOMAIN-SUFFIX,aol.com
+DOMAIN-SUFFIX,aolnews.com

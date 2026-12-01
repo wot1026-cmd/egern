@@ -191,10 +191,10 @@ ip_cidr_set:
   - 172.110.32.0/21
   - 216.73.80.0/20
 user_agent_set:
-  - "*YouTubeMusic*"
-  - "*com.google.ios.youtubemusic*"
-  - "*youtube*"
-  - "YouTube*"
-  - "YouTubeMusic*"
-  - "com.google.ios.youtube*"
-  - "com.google.ios.youtubemusic*"
+  - '*YouTubeMusic*'
+  - '*com.google.ios.youtubemusic*'
+  - '*youtube*'
+  - 'YouTube*'
+  - 'YouTubeMusic*'
+  - 'com.google.ios.youtube*'
+  - 'com.google.ios.youtubemusic*'

@@ -1,0 +1,12 @@
+# 规则名称: WeTV_Resolve
+# 规则统计: 8
+# 来源: blackmatrix7/ios_rule_script
+
+HOST,wetv.qq.com,WeTV_Resolve
+HOST-SUFFIX,iflix-images.akamaized.net,WeTV_Resolve
+HOST-SUFFIX,iflix.com,WeTV_Resolve
+HOST-SUFFIX,vv.video.qq.com,WeTV_Resolve
+HOST-SUFFIX,wetv.vip,WeTV_Resolve
+HOST-SUFFIX,wetvinfo.com,WeTV_Resolve
+IP-CIDR,150.109.28.51/32,WeTV_Resolve
+USER-AGENT,WeTV*,WeTV_Resolve

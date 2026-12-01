@@ -38074,5 +38074,5 @@ ip_cidr_set:
   - 74.117.182.77/32
   - 78.140.131.214/32
 url_regex_set:
-  - "^https?:\/\/cdn-1rtb\.caiyunapp\.com/creative/.*$"
-  - "^https?:\/\/goblin\.hupu\.com/[^/]+/[^/]+\/interfaceAd\/"
+  - '^https?:\/\/cdn-1rtb\.caiyunapp\.com/creative/.*$'
+  - '^https?:\/\/goblin\.hupu\.com/[^/]+/[^/]+\/interfaceAd\/'

@@ -1,0 +1,8 @@
+# 规则名称: SMG
+# 规则统计: 4
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,cptn.tv
+DOMAIN-SUFFIX,sava.sh.cn
+DOMAIN-SUFFIX,smg.cn
+DOMAIN-SUFFIX,smg.sh.cn

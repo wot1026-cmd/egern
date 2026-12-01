@@ -38,4 +38,4 @@ domain_suffix_set:
   - viacomcbs.com
   - viacomcbspressexpress.com
 user_agent_set:
-  - "PPlus*"
+  - 'PPlus*'

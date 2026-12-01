@@ -1,0 +1,6 @@
+# 规则名称: AirChina
+# 规则统计: 2
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,airchina.com.cn
+DOMAIN-SUFFIX,airchinacargo.com

@@ -1,0 +1,12 @@
+# 规则名称: DynDNS
+# 规则统计: 8
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,blogdns.org,DynDNS
+HOST-SUFFIX,dyn.com,DynDNS
+HOST-SUFFIX,dyndns-ip.com,DynDNS
+HOST-SUFFIX,dyndns-pics.com,DynDNS
+HOST-SUFFIX,dyndns.org,DynDNS
+HOST-SUFFIX,from-pr.com,DynDNS
+HOST-SUFFIX,from-sd.com,DynDNS
+HOST-SUFFIX,is-a-hunter.com,DynDNS

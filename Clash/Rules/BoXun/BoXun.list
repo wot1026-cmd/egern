@@ -1,0 +1,6 @@
+# 规则名称: BoXun
+# 规则统计: 2
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,bowenpress.com
+DOMAIN-SUFFIX,boxun.com

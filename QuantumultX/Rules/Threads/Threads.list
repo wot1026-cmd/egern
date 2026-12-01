@@ -1,0 +1,5 @@
+# 规则名称: Threads
+# 规则统计: 1
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,threads.net,Threads

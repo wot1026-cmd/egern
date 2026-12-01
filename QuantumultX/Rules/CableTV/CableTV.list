@@ -1,0 +1,6 @@
+# 规则名称: CableTV
+# 规则统计: 2
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,cabletv.com.hk,CableTV
+HOST-SUFFIX,i-cable.com,CableTV

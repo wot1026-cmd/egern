@@ -1,0 +1,6 @@
+# 规则名称: Hkgolden
+# 规则统计: 2
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,hkgolden.com,Hkgolden
+HOST-SUFFIX,hkgolden.media,Hkgolden

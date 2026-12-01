@@ -1,0 +1,8 @@
+# 规则名称: HuYa
+# 规则统计: 4
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,huya.com,HuYa
+HOST-SUFFIX,huyagame.cn,HuYa
+HOST-SUFFIX,peiwanlu.com,HuYa
+HOST-SUFFIX,snapplay.com,HuYa

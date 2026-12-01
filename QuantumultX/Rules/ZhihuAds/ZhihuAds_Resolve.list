@@ -1,0 +1,10 @@
+# 规则名称: ZhihuAds_Resolve
+# 规则统计: 6
+# 来源: blackmatrix7/ios_rule_script
+
+HOST,appcloud2.in.zhihu.com,ZhihuAds_Resolve
+HOST,mqtt.zhihu.com,ZhihuAds_Resolve
+HOST,sugar.zhihu.com,ZhihuAds_Resolve
+IP6-CIDR,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,ZhihuAds_Resolve
+IP-CIDR,118.89.204.198/32,ZhihuAds_Resolve
+USER-AGENT,AVOS*,ZhihuAds_Resolve

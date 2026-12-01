@@ -28,4 +28,4 @@ domain_suffix_set:
 domain_keyword_set:
   - abematv.akamaized.net
 user_agent_set:
-  - "AbemaTV*"
+  - 'AbemaTV*'

@@ -1,0 +1,8 @@
+# 规则名称: ChinaNews
+# 规则统计: 4
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,chinanews.com,ChinaNews
+HOST-SUFFIX,chinanews.com.cn,ChinaNews
+HOST-SUFFIX,cns.com.cn,ChinaNews
+HOST-SUFFIX,ecns.cn,ChinaNews

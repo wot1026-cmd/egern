@@ -252,4 +252,4 @@ domain_suffix_set:
 domain_keyword_set:
   - paypal
 user_agent_set:
-  - "PayPal*"
+  - 'PayPal*'

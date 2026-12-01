@@ -1,0 +1,7 @@
+# 规则名称: iTalkBB
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,api.tv.colnv.com
+DOMAIN-SUFFIX,italkbb.com
+DOMAIN-SUFFIX,italkbbtv.com

@@ -10,4 +10,4 @@ domain_set:
 domain_suffix_set:
   - encoretvb.com
 user_agent_set:
-  - "encoreTVB*"
+  - 'encoreTVB*'

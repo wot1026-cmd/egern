@@ -176,4 +176,4 @@ domain_suffix_set:
   - watchdisneyfe.com
   - watchespn.com
 user_agent_set:
-  - "Disney+*"
+  - 'Disney+*'

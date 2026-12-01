@@ -1,0 +1,29 @@
+# 规则名称: KuangShi_Resolve
+# 规则统计: 25
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,brainplusplus.com.cn,KuangShi_Resolve
+HOST-SUFFIX,brainpp.cn,KuangShi_Resolve
+HOST-SUFFIX,datafun.vip,KuangShi_Resolve
+HOST-SUFFIX,face-plus-plus.com,KuangShi_Resolve
+HOST-SUFFIX,faceid.com,KuangShi_Resolve
+HOST-SUFFIX,faceplusplus.com,KuangShi_Resolve
+HOST-SUFFIX,faceplusplus.com.cn,KuangShi_Resolve
+HOST-SUFFIX,imageplusplus.cn,KuangShi_Resolve
+HOST-SUFFIX,imageplusplus.com,KuangShi_Resolve
+HOST-SUFFIX,imageplusplus.com.cn,KuangShi_Resolve
+HOST-SUFFIX,imageplusplus.net,KuangShi_Resolve
+HOST-SUFFIX,kaolacam.net,KuangShi_Resolve
+HOST-SUFFIX,koalacam.net,KuangShi_Resolve
+HOST-SUFFIX,kuangshitech.com,KuangShi_Resolve
+HOST-SUFFIX,megcup.com,KuangShi_Resolve
+HOST-SUFFIX,megvii-inc.com,KuangShi_Resolve
+HOST-SUFFIX,megvii.com,KuangShi_Resolve
+HOST-SUFFIX,visionhacker.com,KuangShi_Resolve
+HOST-SUFFIX,xcyuntech.cn,KuangShi_Resolve
+HOST-SUFFIX,xiaodaijl.com,KuangShi_Resolve
+HOST-SUFFIX,xlsdn.cn,KuangShi_Resolve
+HOST-SUFFIX,xlsdn.com,KuangShi_Resolve
+HOST-SUFFIX,yuesuoping.com,KuangShi_Resolve
+IP-CIDR,114.98.177.194/31,KuangShi_Resolve
+IP-CIDR,114.98.177.196/32,KuangShi_Resolve

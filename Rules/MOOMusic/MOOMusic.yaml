@@ -3,4 +3,4 @@
 # 来源: blackmatrix7/ios_rule_script
 
 user_agent_set:
-  - "TencentMidasConnect*"
+  - 'TencentMidasConnect*'

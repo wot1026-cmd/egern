@@ -1,0 +1,37 @@
+# 规则名称: Qobuz_Resolve
+# 规则统计: 33
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,cobeuz.fr,Qobuz_Resolve
+HOST-SUFFIX,cobuz.fr,Qobuz_Resolve
+HOST-SUFFIX,cobuzz.fr,Qobuz_Resolve
+HOST-SUFFIX,kobuz.fr,Qobuz_Resolve
+HOST-SUFFIX,qobuz.at,Qobuz_Resolve
+HOST-SUFFIX,qobuz.be,Qobuz_Resolve
+HOST-SUFFIX,qobuz.biz,Qobuz_Resolve
+HOST-SUFFIX,qobuz.ca,Qobuz_Resolve
+HOST-SUFFIX,qobuz.ch,Qobuz_Resolve
+HOST-SUFFIX,qobuz.co.uk,Qobuz_Resolve
+HOST-SUFFIX,qobuz.com,Qobuz_Resolve
+HOST-SUFFIX,qobuz.de,Qobuz_Resolve
+HOST-SUFFIX,qobuz.eu,Qobuz_Resolve
+HOST-SUFFIX,qobuz.fi,Qobuz_Resolve
+HOST-SUFFIX,qobuz.fr,Qobuz_Resolve
+HOST-SUFFIX,qobuz.gr,Qobuz_Resolve
+HOST-SUFFIX,qobuz.hk,Qobuz_Resolve
+HOST-SUFFIX,qobuz.info,Qobuz_Resolve
+HOST-SUFFIX,qobuz.it,Qobuz_Resolve
+HOST-SUFFIX,qobuz.lt,Qobuz_Resolve
+HOST-SUFFIX,qobuz.lu,Qobuz_Resolve
+HOST-SUFFIX,qobuz.net,Qobuz_Resolve
+HOST-SUFFIX,qobuz.org,Qobuz_Resolve
+HOST-SUFFIX,qobuz.pl,Qobuz_Resolve
+HOST-SUFFIX,qobuz.ro,Qobuz_Resolve
+HOST-SUFFIX,qobuz.se,Qobuz_Resolve
+HOST-SUFFIX,qobuz.tv,Qobuz_Resolve
+HOST-SUFFIX,qobuz.us,Qobuz_Resolve
+HOST-SUFFIX,quobuz.com,Qobuz_Resolve
+HOST-SUFFIX,quobuz.fr,Qobuz_Resolve
+HOST-SUFFIX,static-qobuz.com,Qobuz_Resolve
+IP-CIDR,52.211.1.180/32,Qobuz_Resolve
+IP-CIDR,99.81.97.56/32,Qobuz_Resolve

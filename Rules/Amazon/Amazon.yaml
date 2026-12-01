@@ -209,7 +209,7 @@ ip_cidr_set:
   - 54.230.156.0/22
   - 54.93.0.0/16
 url_regex_set:
-  - "^https?:\/\/www\.amazon\.com\/(Amazon-Video|gp\/video)\/"
+  - '^https?:\/\/www\.amazon\.com\/(Amazon-Video|gp\/video)\/'
 user_agent_set:
-  - "InstantVideo.US*"
-  - "Prime%20Video*"
+  - 'InstantVideo.US*'
+  - 'Prime%20Video*'

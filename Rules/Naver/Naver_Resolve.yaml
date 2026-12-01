@@ -66,4 +66,4 @@ ip_cidr_set:
   - 203.174.66.64/26
   - 203.174.77.0/24
 user_agent_set:
-  - "LINE%20TV*"
+  - 'LINE%20TV*'

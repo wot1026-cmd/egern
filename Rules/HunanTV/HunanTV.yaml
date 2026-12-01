@@ -11,4 +11,4 @@ domain_suffix_set:
   - mgtv.com
   - tazai.com
 user_agent_set:
-  - "MGTV*"
+  - 'MGTV*'

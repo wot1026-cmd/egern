@@ -1,0 +1,11 @@
+# 规则名称: Deepin
+# 规则统计: 7
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,chinauos.com
+DOMAIN-SUFFIX,deepin.cn
+DOMAIN-SUFFIX,deepin.com
+DOMAIN-SUFFIX,deepin.io
+DOMAIN-SUFFIX,deepin.org
+DOMAIN-SUFFIX,linglong.dev
+DOMAIN-SUFFIX,uniontech.com

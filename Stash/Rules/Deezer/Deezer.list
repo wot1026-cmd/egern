@@ -1,0 +1,6 @@
+# 规则名称: Deezer
+# 规则统计: 2
+# 来源: blackmatrix7/ios_rule_script
+
+DOMAIN-SUFFIX,deezer.com
+DOMAIN-SUFFIX,dzcdn.net

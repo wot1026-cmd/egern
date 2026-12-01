@@ -1,0 +1,7 @@
+# 规则名称: Deezer
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,deezer.com,Deezer
+HOST-SUFFIX,dzcdn.net,Deezer
+USER-AGENT,Deezer*,Deezer

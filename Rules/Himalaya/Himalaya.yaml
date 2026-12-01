@@ -21,4 +21,4 @@ domain_suffix_set:
   - zhishiu.com
   - zhishiv.com
 user_agent_set:
-  - "Himalaya*"
+  - 'Himalaya*'

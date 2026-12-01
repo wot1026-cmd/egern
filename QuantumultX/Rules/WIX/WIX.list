@@ -1,0 +1,13 @@
+# 规则名称: WIX
+# 规则统计: 9
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,editorx.com,WIX
+HOST-SUFFIX,parastorage.com,WIX
+HOST-SUFFIX,wix-code.com,WIX
+HOST-SUFFIX,wix.com,WIX
+HOST-SUFFIX,wixanswers.com,WIX
+HOST-SUFFIX,wixapps.net,WIX
+HOST-SUFFIX,wixmp.com,WIX
+HOST-SUFFIX,wixsite.com,WIX
+HOST-SUFFIX,wixstatic.com,WIX

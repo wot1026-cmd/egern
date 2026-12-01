@@ -129,7 +129,7 @@ ip_cidr_set:
   - 134.175.207.130/32
   - 203.107.1.0/24
 user_agent_set:
-  - "*bili*"
-  - "Bilibili*"
-  - "bili*"
-  - "bili-inter*"
+  - '*bili*'
+  - 'Bilibili*'
+  - 'bili*'
+  - 'bili-inter*'

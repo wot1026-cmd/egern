@@ -25,8 +25,8 @@ ip_cidr_set:
   - 27.159.95.0/32
   - 58.58.81.129/32
 user_agent_set:
-  - "MOO%E9%9F%B3%E4%B9%90*"
-  - "QQ%E9%9F%B3%E4%B9%90"
-  - "TencentMidasConnect*"
-  - "live4iphone*"
-  - "qqlive4iphone*"
+  - 'MOO%E9%9F%B3%E4%B9%90*'
+  - 'QQ%E9%9F%B3%E4%B9%90'
+  - 'TencentMidasConnect*'
+  - 'live4iphone*'
+  - 'qqlive4iphone*'

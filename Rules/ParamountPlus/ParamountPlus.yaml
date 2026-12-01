@@ -14,4 +14,4 @@ domain_suffix_set:
   - paramountplus.com
   - pplusstatic.com
 user_agent_set:
-  - "PPlus*"
+  - 'PPlus*'

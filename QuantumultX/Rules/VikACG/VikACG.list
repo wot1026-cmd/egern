@@ -1,0 +1,6 @@
+# 规则名称: VikACG
+# 规则统计: 2
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,picjs.xyz,VikACG
+HOST-SUFFIX,vikacg.com,VikACG

@@ -674,6 +674,6 @@ domain_keyword_set:
   - onedrive
   - skydrive
 user_agent_set:
-  - "Microsoft*"
-  - "OneDrive*"
-  - "OneDriveiOSApp*"
+  - 'Microsoft*'
+  - 'OneDrive*'
+  - 'OneDriveiOSApp*'

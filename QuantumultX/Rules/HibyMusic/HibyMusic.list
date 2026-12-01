@@ -1,0 +1,7 @@
+# 规则名称: HibyMusic
+# 规则统计: 3
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,hiby.cd,HibyMusic
+HOST-SUFFIX,hiby.com,HibyMusic
+HOST-SUFFIX,hibymusic.com,HibyMusic

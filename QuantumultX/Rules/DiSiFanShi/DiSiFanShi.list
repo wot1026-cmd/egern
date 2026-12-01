@@ -1,0 +1,8 @@
+# 规则名称: DiSiFanShi
+# 规则统计: 4
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,4paradigm.com,DiSiFanShi
+HOST-SUFFIX,aihero100.com,DiSiFanShi
+HOST-SUFFIX,tuijianxitong.cn,DiSiFanShi
+HOST-SUFFIX,v1zhushou.com,DiSiFanShi

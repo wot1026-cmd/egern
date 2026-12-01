@@ -23,4 +23,4 @@ domain_suffix_set:
 domain_keyword_set:
   - voddazn
 user_agent_set:
-  - "DAZN*"
+  - 'DAZN*'

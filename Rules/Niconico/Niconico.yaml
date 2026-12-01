@@ -13,4 +13,4 @@ domain_suffix_set:
   - simg.jp
   - socdm.com
 user_agent_set:
-  - "Niconico*"
+  - 'Niconico*'

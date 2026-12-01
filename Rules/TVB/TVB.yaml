@@ -26,5 +26,5 @@ domain_suffix_set:
   - videos-f.jwpsrv.com
   - youboranqs01.com
 user_agent_set:
-  - "encoreTVB*"
-  - "mytv*"
+  - 'encoreTVB*'
+  - 'mytv*'

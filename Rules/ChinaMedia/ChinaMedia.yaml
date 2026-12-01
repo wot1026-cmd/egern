@@ -1,5 +1,5 @@
 # 规则名称: ChinaMedia
-# 规则统计: 437
+# 规则统计: 440
 # 来源: blackmatrix7/ios_rule_script
 
 no_resolve: true
@@ -414,35 +414,38 @@ ip_cidr_set:
   - 59.111.181.38/32
   - 59.111.181.60/32
 user_agent_set:
-  - "%E4%BC%98%E9%85%B7*"
-  - "%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91"
-  - "%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90"
-  - "%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90*"
-  - "%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90*"
-  - "*QIYI*"
-  - "*bili*"
-  - "AcFun*"
-  - "Bilibili*"
-  - "DomesticMedia*"
-  - "MGTV*"
-  - "MOO%E9%9F%B3%E4%B9%90*"
-  - "MOO*"
-  - "MiguVideo*"
-  - "NeteaseMusic*"
-  - "PPStream*"
-  - "QIYI*"
-  - "QQ%E9%9F%B3%E4%B9%90"
-  - "QQ%e9%9f%b3%e4%b9%90*"
-  - "QQMusic*"
-  - "QYPlayer*"
-  - "TencentMidasConnect*"
-  - "YYeTs*"
-  - "Youku*"
-  - "baiduyinyue"
-  - "bili*"
-  - "bili-inter*"
-  - "iQiYi*"
-  - "live4iphone*"
-  - "qqlive4iphone*"
-  - "walkman*"
-  - "xiami*"
+  - '%E4%BC%98%E9%85%B7*'
+  - '%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91'
+  - '%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90'
+  - '%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90*'
+  - '%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90*'
+  - '*QIYI*'
+  - '*bili*'
+  - 'AcFun*'
+  - 'Bilibili*'
+  - 'DomesticMedia*'
+  - 'MGTV*'
+  - 'MOO%E9%9F%B3%E4%B9%90*'
+  - 'MOO*'
+  - 'MiguVideo*'
+  - 'NeteaseMusic*'
+  - 'PPStream*'
+  - 'QIYI*'
+  - 'QQ%E9%9F%B3%E4%B9%90'
+  - 'QQ%e9%9f%b3%e4%b9%90*'
+  - 'QQMusic*'
+  - 'QYPlayer*'
+  - 'TencentMidasConnect*'
+  - 'YYeTs*'
+  - 'Youku*'
+  - 'baiduyinyue'
+  - 'bili*'
+  - 'bili-inter*'
+  - 'bilibili*'
+  - 'iQiYi*'
+  - 'iQiyi*'
+  - 'live4iphone*'
+  - 'qqlive4iphone*'
+  - 'walkman*'
+  - 'xiami*'
+  - 'youku*'

@@ -1,0 +1,8 @@
+# 规则名称: SublimeText
+# 规则统计: 4
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,packagecontrol.io,SublimeText
+HOST-SUFFIX,sublimehq.com,SublimeText
+HOST-SUFFIX,sublimemerge.com,SublimeText
+HOST-SUFFIX,sublimetext.com,SublimeText

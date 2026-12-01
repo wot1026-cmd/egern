@@ -377,4 +377,4 @@ domain_suffix_set:
 ip_cidr_set:
   - 114.246.10.65/32
 user_agent_set:
-  - "TikTok*"
+  - 'TikTok*'

@@ -1,0 +1,8 @@
+# 规则名称: ChengTongWangPan
+# 规则统计: 4
+# 来源: blackmatrix7/ios_rule_script
+
+HOST-SUFFIX,ctfile.com,ChengTongWangPan
+HOST-SUFFIX,ctfile.net,ChengTongWangPan
+HOST-SUFFIX,n802.com,ChengTongWangPan
+HOST-SUFFIX,tv002.com,ChengTongWangPan

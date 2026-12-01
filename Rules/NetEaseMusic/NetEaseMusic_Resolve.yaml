@@ -34,5 +34,5 @@ ip_cidr_set:
   - 59.111.19.33/32
   - 59.111.21.14/31
 user_agent_set:
-  - "%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90*"
-  - "NeteaseMusic*"
+  - '%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90*'
+  - 'NeteaseMusic*'
