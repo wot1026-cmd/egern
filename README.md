@@ -1,6 +1,6 @@
-# Egern 规则集
+# 分流规则集
 
-从 [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) 自动构建的 Egern 格式规则集。
+从 [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) 自动构建，支持 Egern、Surge、Clash、Loon、Quantumult X、Shadowrocket、Stash。
 
 ## 输出结构
 
@@ -30,16 +30,39 @@ Rules/
 # rules 部分
 rules:
   - rule_set:
-      match: https://raw.githubusercontent.com/wot1026-cmd/egern/main/Rules/Apple/Apple.yaml
+      match: https://raw.githubusercontent.com/wot1026/egern/main/Rules/Apple/Apple.yaml
     policy: DIRECT
 
 # dns 部分
 dns:
   forward:
     - proxy_rule_set:
-        match: https://raw.githubusercontent.com/wot1026-cmd/egern/main/Rules/Apple/Apple_DNS.yaml
+        match: https://raw.githubusercontent.com/wot1026/egern/main/Rules/Apple/Apple_DNS.yaml
         value: bootstrap
 ```
+
+## 其他客户端
+
+路径格式：`<客户端>/Rules/<分类>/<名称>.list`，客户端目录为
+`Surge`、`Clash`、`Loon`、`QuantumultX`、`Shadowrocket`、`Stash`。
+
+```
+https://raw.githubusercontent.com/wot1026/egern/main/Surge/Rules/Apple/Apple.list
+```
+
+- 所有文件都是带类型前缀的普通规则集，包括 `_Domain` 文件：Surge / Shadowrocket 用 `RULE-SET`（不要用 `DOMAIN-SET`），Clash / Stash 用 `behavior: classical`、`format: text`。
+- 部分分类按上游方式拆分：`X.list` 和 `X_Domain.list` 要一起用，或者只用 `X_All.list`。
+- 客户端不支持的规则类型会被过滤：
+
+| 客户端 | 过滤掉的类型 |
+|---|---|
+| Surge | 无 |
+| Loon、Shadowrocket | PROCESS-NAME |
+| Clash | USER-AGENT、URL-REGEX |
+| Stash | USER-AGENT、URL-REGEX、AND、OR、NOT |
+| Quantumult X | PROCESS-NAME、DEST-PORT、URL-REGEX、AND、OR、NOT |
+
+- Quantumult X 文件里的策略名是文件名，引用时建议用 `force-policy` 指定策略。
 
 ## 相比 Repcz/EgernRules 原版的改动
 
