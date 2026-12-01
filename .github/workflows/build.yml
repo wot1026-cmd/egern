@@ -1,7 +1,8 @@
 # =============================================================================
-# 多客户端规则集自动构建工作流
-# 每天 UTC 0:30 自动运行，从 blackmatrix7/ios_rule_script 下载全部规则，
-# 生成 Egern / Surge / Clash / Loon / QuantumultX / Shadowrocket / Stash 格式
+# Egern / Stash 规则集自动构建工作流
+# 每天 UTC 0:30 自动运行，从 blackmatrix7/ios_rule_script 的 rule/Surge 下载规则，
+# 生成 Egern 和 Stash 格式（上游没有这两种格式）。
+# Surge / Clash / Loon / QuantumultX / Shadowrocket 请直接引用上游原生目录。
 # 转换逻辑见 scripts/build.py
 # =============================================================================
 name: Build
@@ -67,11 +68,11 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
 
       # =======================================================================
-      # Step 3: 生成各客户端规则集
-      # Rules/                  Egern (完整版 + DNS 精简版，路径与旧版一致)
-      # {客户端}/Rules/         Surge / Clash / Loon / QuantumultX /
-      #                         Shadowrocket / Stash
-      # 清理、排序、去重、格式转换全部在 scripts/build.py 里完成
+      # Step 3: 生成规则集
+      # Rules/          Egern (完整版 + DNS 精简版)
+      # Stash/Rules/    Stash (classical)
+      # 清理、排序、去重、格式转换全部在 scripts/build.py 里完成；
+      # 目标客户端不支持而被跳过的类型会在日志末尾汇总
       # =======================================================================
       - name: Build Rulesets
         run: |
